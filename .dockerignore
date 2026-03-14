@@ -1,0 +1,14 @@
+.git
+.vscode
+node_modules
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+venv
+.hermes
+brain
+task.md
+implementation_plan.md
+walkthrough.md

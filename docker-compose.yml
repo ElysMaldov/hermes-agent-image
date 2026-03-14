@@ -1,0 +1,13 @@
+services:
+  hermes:
+    build: .
+    image: hermes-agent:latest
+    container_name: hermes-agent
+    stdin_open: true # Allows interaction with the CLI
+    tty: true        # Required for the interactive CLI
+    volumes:
+      - hermes_data:/home/hermes/.hermes
+
+volumes:
+  hermes_data:
+    name: hermes_data
